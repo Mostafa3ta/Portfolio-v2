@@ -18,13 +18,13 @@ export const metadata: Metadata = {
     type: "article",
     locale: "en_US",
     url: "/work/elevent",
-    title: `Elevent case study | ${SITE.name}`,
+    title: `${SITE.name} | Elevent Product Delivery & Workflow Validation`,
     description,
     siteName: SITE.name,
   },
   twitter: {
     card: "summary_large_image",
-    title: `Elevent case study | ${SITE.name}`,
+    title: `${SITE.name} | Elevent Product Delivery & Workflow Validation`,
     description,
   },
 };
@@ -76,16 +76,39 @@ const results = [
 ];
 
 const stack = [
-  ["Frontend", "Next.js (App Router), React, TypeScript, Tailwind CSS, shadcn/ui, React Hook Form, Zod"],
+  [
+    "Frontend",
+    "Next.js (App Router), React, TypeScript, Tailwind CSS, shadcn/ui, React Hook Form, Zod",
+  ],
   ["Backend", "FastAPI, PostgreSQL, Alembic"],
-  ["Platform", "Cloudflare Workers (OpenNext), DigitalOcean, Docker, GitLab CI"],
-  ["Mobile", "React Native, Expo (in progress)"],
+  [
+    "Platform",
+    "Cloudflare Workers (OpenNext), DigitalOcean, Docker, GitLab CI",
+  ],
+  // ["Mobile", "React Native, Expo (in progress)"],
 ];
 
-function Section({ id, title, children }: { id: string; title: string; children: ReactNode }) {
+function Section({
+  id,
+  title,
+  children,
+}: {
+  id: string;
+  title: string;
+  children: ReactNode;
+}) {
   return (
-    <section id={id} aria-labelledby={`${id}-heading`} className="mt-14 scroll-mt-8">
-      <h2 id={`${id}-heading`} className="text-sm font-bold uppercase tracking-widest text-slate-200">{title}</h2>
+    <section
+      id={id}
+      aria-labelledby={`${id}-heading`}
+      className="mt-14 scroll-mt-8"
+    >
+      <h2
+        id={`${id}-heading`}
+        className="text-sm font-bold uppercase tracking-widest text-slate-200"
+      >
+        {title}
+      </h2>
       <div className="mt-4">{children}</div>
     </section>
   );
@@ -98,35 +121,58 @@ export default function EleventCaseStudy() {
         href="/"
         className="group mb-10 inline-flex items-center font-semibold leading-tight text-teal-300 hover:text-teal-200"
       >
-        <FaArrowLeft aria-hidden className="mr-2 h-4 w-4 transition-transform group-hover:-translate-x-1 motion-reduce:transition-none" />
+        <FaArrowLeft
+          aria-hidden
+          className="mr-2 h-4 w-4 transition-transform group-hover:-translate-x-1 motion-reduce:transition-none"
+        />
         {SITE.name}
       </Link>
 
       <main id="content" tabIndex={-1} className="focus:outline-none">
         <header>
-          <p className="text-xs font-semibold uppercase tracking-widest text-teal-300">Case study</p>
-          <h1 className="mt-2 text-4xl font-bold tracking-tight text-slate-100 sm:text-5xl">Elevent</h1>
+          <p className="text-xs font-semibold uppercase tracking-widest text-teal-300">
+            Product Delivery & Workflow Validation
+          </p>
+          <h1 className="mt-2 text-4xl font-bold tracking-tight text-slate-100 sm:text-5xl">
+            Elevent
+          </h1>
           <p className="mt-4 text-lg leading-normal text-slate-300">
-            A live event-operations platform for food and retail vendors at UAE events. I’m its sole developer: I own the
-            frontend, and I shipped and run the whole product.
+            A live event-operations platform for food and retail vendors at UAE
+            events, covering end-to-end delivery, role-based workflow
+            validation, and live production operations.
           </p>
           <dl className="mt-8 grid gap-4 rounded-xl border border-slate-700/50 bg-slate-800/30 p-5 text-sm sm:grid-cols-2">
             <div>
-              <dt className="text-xs font-semibold uppercase tracking-wide text-slate-400">Role</dt>
-              <dd className="mt-1 text-slate-200">Frontend Engineer (Sole Developer)</dd>
+              <dt className="text-xs font-semibold uppercase tracking-wide text-slate-400">
+                Role
+              </dt>
+              <dd className="mt-1 text-slate-200">
+                Web Application Specialist
+              </dd>
             </div>
             <div>
-              <dt className="text-xs font-semibold uppercase tracking-wide text-slate-400">Timeline</dt>
-              <dd className="mt-1 text-slate-200">Jan 2026 – present · live since Oct 2026</dd>
+              <dt className="text-xs font-semibold uppercase tracking-wide text-slate-400">
+                Timeline
+              </dt>
+              <dd className="mt-1 text-slate-200">
+                Jan 2026 – present · live since Oct 2026
+              </dd>
             </div>
-            <div>
+            {/* <div>
               <dt className="text-xs font-semibold uppercase tracking-wide text-slate-400">Platforms</dt>
               <dd className="mt-1 text-slate-200">Web app; iOS and Android app in progress</dd>
-            </div>
+            </div> */}
             <div>
-              <dt className="text-xs font-semibold uppercase tracking-wide text-slate-400">Live site</dt>
+              <dt className="text-xs font-semibold uppercase tracking-wide text-slate-400">
+                Live site
+              </dt>
               <dd className="mt-1">
-                <a href="https://elevent.ae/" target="_blank" rel="noreferrer noopener" className="group/link inline-flex items-baseline font-medium text-slate-200 hover:text-teal-300 focus-visible:text-teal-300">
+                <a
+                  href="https://elevent.ae/"
+                  target="_blank"
+                  rel="noreferrer noopener"
+                  className="group/link inline-flex items-baseline font-medium text-slate-200 hover:text-teal-300 focus-visible:text-teal-300"
+                >
                   elevent.ae
                   <MdOutlineArrowOutward aria-hidden className="icon_style" />
                   <span className="sr-only"> (opens in new tab)</span>
@@ -140,7 +186,10 @@ export default function EleventCaseStudy() {
           <ul className="flex flex-wrap gap-2 text-sm">
             {sections.map((section) => (
               <li key={section.id}>
-                <a href={`#${section.id}`} className="inline-block rounded-full border border-slate-700 px-3 py-1 text-slate-300 hover:border-teal-400/50 hover:text-teal-300 focus-visible:text-teal-300">
+                <a
+                  href={`#${section.id}`}
+                  className="inline-block rounded-full border border-slate-700 px-3 py-1 text-slate-300 hover:border-teal-400/50 hover:text-teal-300 focus-visible:text-teal-300"
+                >
                   {section.label}
                 </a>
               </li>
@@ -150,10 +199,12 @@ export default function EleventCaseStudy() {
 
         <Section id="problem" title="The problem">
           <p className="leading-relaxed text-slate-400">
-            Events bring in dozens of food trucks and kiosks, each with expiring licences, a contract, a POS terminal and sales
-            to reconcile. Elevent replaces the spreadsheets with one platform, from vendor onboarding to payouts, with a portal
-            for each of its 7 user types (13 roles, 45 permissions): vendors, event clients, organizers, food-safety auditors,
-            finance, freelancers and admins.
+            Events bring in dozens of food trucks and kiosks, each with expiring
+            licences, a contract, a POS terminal and sales to reconcile. Elevent
+            replaces the spreadsheets with one platform, from vendor onboarding
+            to payouts, with a portal for each of its 7 user types (13 roles, 45
+            permissions): vendors, event clients, organizers, food-safety
+            auditors, finance, freelancers and admins.
           </p>
         </Section>
 
@@ -164,8 +215,14 @@ export default function EleventCaseStudy() {
             </div>
             <figcaption className="mt-4">
               <ul className="space-y-2 text-sm leading-normal text-slate-400">
-                <li>The browser only talks to the Next.js app, which keeps the session in an httpOnly cookie and proxies every API call.</li>
-                <li>The API, a background worker for reminders and email, and the database run on DigitalOcean, with automated backups.</li>
+                <li>
+                  The browser only talks to the Next.js app, which keeps the
+                  session in an httpOnly cookie and proxies every API call.
+                </li>
+                <li>
+                  The API, a background worker for reminders and email, and the
+                  database run on DigitalOcean, with automated backups.
+                </li>
               </ul>
             </figcaption>
           </figure>
@@ -176,13 +233,17 @@ export default function EleventCaseStudy() {
             <div className="rounded-xl border border-slate-700/50 bg-slate-800/30 p-5">
               <h3 className="font-semibold text-slate-200">Owned</h3>
               <ul className="mt-3 space-y-2 text-sm leading-normal text-slate-400">
-                {owned.map((item) => <li key={item}>{item}</li>)}
+                {owned.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
               </ul>
             </div>
             <div className="rounded-xl border border-slate-700/50 bg-slate-800/30 p-5">
               <h3 className="font-semibold text-slate-200">Decided</h3>
               <ul className="mt-3 space-y-2 text-sm leading-normal text-slate-400">
-                {decided.map((item) => <li key={item}>{item}</li>)}
+                {decided.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
               </ul>
             </div>
           </div>
@@ -193,34 +254,54 @@ export default function EleventCaseStudy() {
             {decisions.map((decision, index) => (
               <li key={decision.title}>
                 <h3 className="font-semibold text-slate-100">
-                  <span aria-hidden className="mr-2 text-teal-300">{index + 1}.</span>
+                  <span aria-hidden className="mr-2 text-teal-300">
+                    {index + 1}.
+                  </span>
                   {decision.title}
                 </h3>
-                <p className="mt-2 text-sm leading-relaxed text-slate-400">{decision.body}</p>
+                <p className="mt-2 text-sm leading-relaxed text-slate-400">
+                  {decision.body}
+                </p>
               </li>
             ))}
           </ol>
         </Section>
 
         <Section id="bug" title="A production bug, and the fix">
-          <h3 className="font-semibold text-slate-100">iPhones wouldn’t play the homepage video</h3>
+          <h3 className="font-semibold text-slate-100">
+            iPhones wouldn’t play the homepage video
+          </h3>
           <p className="mt-2 text-sm leading-relaxed text-slate-400">
-            On the live Cloudflare platform, Safari on iPhone never started the homepage video. Safari requests video in byte
-            ranges and expects <code className="text-slate-300">206 Partial Content</code>, but Cloudflare’s static serving
-            ignored the <code className="text-slate-300">Range</code> header. I added a small route that answers range requests
-            with 206 and the right <code className="text-slate-300">Content-Range</code>, verified it on the production build,
-            and shipped it before the video reached users.
+            On the live Cloudflare platform, Safari on iPhone never started the
+            homepage video. Safari requests video in byte ranges and expects{" "}
+            <code className="text-slate-300">206 Partial Content</code>, but
+            Cloudflare’s static serving ignored the{" "}
+            <code className="text-slate-300">Range</code> header. I added a
+            small route that answers range requests with 206 and the right{" "}
+            <code className="text-slate-300">Content-Range</code>, verified it
+            on the production build, and shipped it before the video reached
+            users.
           </p>
         </Section>
 
         <Section id="results" title="Results">
           <dl className="grid gap-3 sm:grid-cols-2">
             {results.map(([value, label]) => (
-              <div key={label} className="rounded-xl border border-slate-700/50 bg-slate-800/30 p-4">
+              <div
+                key={label}
+                className="rounded-xl border border-slate-700/50 bg-slate-800/30 p-4"
+              >
                 <dt className="sr-only">{label}</dt>
                 <dd>
-                  <span className="block text-2xl font-bold text-teal-200">{value}</span>
-                  <span aria-hidden className="mt-1 block text-sm leading-snug text-slate-400">{label}</span>
+                  <span className="block text-2xl font-bold text-teal-200">
+                    {value}
+                  </span>
+                  <span
+                    aria-hidden
+                    className="mt-1 block text-sm leading-snug text-slate-400"
+                  >
+                    {label}
+                  </span>
                 </dd>
               </div>
             ))}
@@ -237,20 +318,9 @@ export default function EleventCaseStudy() {
             ))}
           </dl>
         </Section>
-
-        <div className="mt-14 rounded-xl border border-slate-700/50 bg-slate-800/30 p-6">
-          <p className="text-lg font-semibold text-slate-100">Want to go deeper?</p>
-          <p className="mt-1 text-sm text-slate-400">I’m happy to walk through the architecture and the trade-offs in an interview.</p>
-          <Link
-            href="/#contact"
-            className="mt-4 inline-flex items-center gap-2 rounded-lg border border-teal-400/40 bg-teal-400/10 px-4 py-2.5 font-semibold leading-tight text-teal-200 transition-colors duration-300 hover:border-teal-300 hover:bg-teal-400/20"
-          >
-            Get in touch
-          </Link>
-        </div>
       </main>
 
-      <Footer />
+      {/* <Footer /> */}
     </div>
   );
 }

@@ -62,6 +62,6 @@ BASE_URL=https://portfolio-v2-7p0.pages.dev npm run test:e2e   # the same tests 
 
 ## Contact
 
-- **Email**: mostafa.mahmoud.frontend@gmail.com
+- **Email**: mostafa.mahmoud.app@gmail.com
 - **LinkedIn**: [mostafa-m-dev](https://www.linkedin.com/in/mostafa-m-dev)
 - **GitHub**: [Mostafa3ta](https://github.com/Mostafa3ta)

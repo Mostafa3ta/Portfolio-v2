@@ -30,20 +30,20 @@ export default function ArchitectureDiagram() {
       </defs>
 
       {/* Clients */}
-      <rect x="8" y="8" width="252" height="56" rx="10" {...box} />
-      <text x="134" y="32" textAnchor="middle" {...title}>Web browser</text>
-      <text x="134" y="51" textAnchor="middle" {...sub}>Desktop and mobile web</text>
+      <rect x="8" y="8" width="384" height="56" rx="10" {...box} />
+      <text x="200" y="32" textAnchor="middle" {...title}>Web browser</text>
+      <text x="200" y="51" textAnchor="middle" {...sub}>Desktop and mobile web</text>
 
-      <rect x="276" y="8" width="116" height="56" rx="10" {...box} />
-      <text x="334" y="32" textAnchor="middle" {...title} fontSize={13}>iOS / Android</text>
-      <text x="334" y="51" textAnchor="middle" {...sub}>in progress</text>
+      {/* <rect x="276" y="8" width="116" height="56" rx="10" {...box} /> */}
+      {/* <text x="334" y="32" textAnchor="middle" {...title} fontSize={13}>iOS / Android</text>
+      <text x="334" y="51" textAnchor="middle" {...sub}>in progress</text> */}
 
       {/* Browser → Next.js app */}
-      <line x1="134" y1="64" x2="134" y2="104" {...arrow} />
-      <text x="142" y="89" {...sub}>HTTPS</text>
+      <line x1="200" y1="64" x2="200" y2="104" {...arrow} />
+      <text x="206" y="89" {...sub}>HTTPS</text>
 
       {/* Next.js on Cloudflare Workers */}
-      <rect x="8" y="108" width="252" height="120" rx="10" {...accent} />
+      <rect x="8" y="108" width="384" height="120" rx="10" {...accent} />
       <text x="24" y="134" {...title} fill="#99f6e4" fontSize={15}>Next.js app</text>
       <text x="24" y="153" {...sub}>Cloudflare Workers · OpenNext</text>
       <text x="24" y="180" {...sub} fill="#cbd5e1">• Pages, SEO, role-based UI</text>
@@ -51,12 +51,12 @@ export default function ArchitectureDiagram() {
       <text x="24" y="218" {...sub} fill="#cbd5e1">• CSRF: origin + token check</text>
 
       {/* Mobile → private connection */}
-      <line x1="334" y1="64" x2="334" y2="250" {...arrow} />
+      {/* <line x1="334" y1="64" x2="334" y2="250" {...arrow} />
       <text x="342" y="150" {...sub}>Bearer</text>
-      <text x="342" y="165" {...sub}>token</text>
+      <text x="342" y="165" {...sub}>token</text> */}
 
       {/* Next.js app → private connection */}
-      <line x1="134" y1="228" x2="134" y2="250" {...arrow} />
+      <line x1="200" y1="228" x2="200" y2="250" {...arrow} />
 
       {/* Private connection to the API */}
       <rect x="8" y="254" width="384" height="44" rx="10" {...accent} strokeDasharray="5 4" />
