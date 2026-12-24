@@ -1,7 +1,7 @@
-# Mostafa Mahmoud: Frontend Engineer portfolio
+# Mostafa Mahmoud - Portfolio
 
-Personal site of a frontend engineer (React · Next.js · TypeScript), with a case study of
-[Elevent](https://elevent.ae/), a live event-operations platform I built and operate as its sole developer.
+Personal portfolio showcasing web applications, SaaS workflow validation, QA testing, and IT/technical support experience—including a production case study of [Elevent](https://elevent.ae), a live event-operations platform I delivered and operate.
+
 
 Live: https://portfolio-v2-7p0.pages.dev
 

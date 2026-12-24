@@ -45,7 +45,7 @@ export const Work: WorkProps[] = [
     {
         name: 'Elevent',
         featured: true,
-        tagline: 'Live event-operations platform · Sole developer',
+        tagline: 'Live event-operations platform ·  Web Application Specialist',
         description: 'One platform for the whole vendor lifecycle at UAE and GCC events: onboarding and document checks, contracts, on-site operations, POS sales, reconciliation and payouts.',
         caseStudy: '/work/elevent',
         link: 'https://elevent.ae/',
